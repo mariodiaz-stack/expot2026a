@@ -7,3 +7,9 @@ en crear
 un repositorio 
 
 usando git 
+
+por medio de 
+
+la consola de 
+
+gitbash 
